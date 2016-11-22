@@ -1,4 +1,4 @@
-## Release text
+### Release text
 * Release title: `v<version>`
 ```
 Total issues resolved: **<amount>**
