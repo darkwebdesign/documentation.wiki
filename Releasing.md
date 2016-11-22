@@ -3,7 +3,7 @@
 ```
 Total issues resolved: **<amount>**
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)
 
 * [<issue>: <description>](<issue-link)
 ```
