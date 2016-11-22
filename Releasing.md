@@ -1,5 +1,5 @@
 ### Release text
-* Release title: `v<version>` (eg: v1.0.0)
+* Release title: `v<version>` (eg: `v1.0.0`)
 ```
 Total issues resolved: **<amount>**
 
