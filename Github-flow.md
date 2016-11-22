@@ -15,7 +15,7 @@
 4. `git push -u origin <version>`
 5. `git subtree split --prefix=<Component> -b symfony-<component>-<subtree-version>`
 6. `git push symfony-<component> symfony-<component>-<subtree-version>:<subtree-version>`
-7. Repeat step #5 and #6 for any other components
+7. Repeat step #5 and #6 for all other components
 
 ## Merge flow
 1. `git checkout master`
@@ -23,4 +23,6 @@
 3. `git push origin master`
 4. `git subtree split --prefix=<Component> -b symfony-<component>-master`
 5. `git push symfony-<component> symfony-<component>-master:master`
-6. Repeat step #5 and #6 for any other components
+6. Repeat step #5 and #6 for all other components
+7. Create release on <version>
+8. Repeat step #7 for all _affected_ components
