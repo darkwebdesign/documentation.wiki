@@ -24,5 +24,5 @@
 4. `git subtree split --prefix=<Component> -b symfony-<component>-master`
 5. `git push symfony-<component> symfony-<component>-master:master`
 6. Repeat step #5 and #6 for all other components
-7. Create release on <version>
+7. Create release on version branch
 8. Repeat step #7 for all _affected_ components
