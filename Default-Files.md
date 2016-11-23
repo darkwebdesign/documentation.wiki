@@ -6,17 +6,17 @@ engines:
         config:
             languages:
                 php:
+    markdownlint:
+        enabled: true
     phpcodesniffer:
         enabled: true
     phpmd:
         enabled: true
-    markdownlint:
-        enabled: true
 
 ratings:
     paths:
-        - "**.php"
         - "**.md"
+        - "**.php"
 ```
 
 ### .gitignore
