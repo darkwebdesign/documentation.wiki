@@ -1,4 +1,4 @@
-.gitignore
+### .gitignore
 ```
 /.idea/
 /build/
@@ -6,7 +6,7 @@
 /vendor/
 ```
 
-.travis.yml
+### .travis.yml
 ```
 language: php
  
@@ -30,7 +30,7 @@ addons:
         repo_token: 6442c5fb6d51d0cf11bab49d2750a6f6bf6071402a0c7697d800847e89e5e333
 ```
 
-composer.json
+### composer.json
 ```
 {
     "name": "darkwebdesign/<repository-name>",
@@ -64,7 +64,7 @@ composer.json
 }
 ```
 
-phpunit.xml.dist
+### phpunit.xml.dist
 ```
 <?xml version="1.0" encoding="UTF-8"?>
  
@@ -101,7 +101,7 @@ phpunit.xml.dist
 </phpunit>
 ```
 
-README.md
+### README.md
 ```
 # <Repository Name>
  
