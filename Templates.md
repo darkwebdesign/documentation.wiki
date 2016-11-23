@@ -84,19 +84,14 @@ after_success:
 ### phpunit.xml.dist
 ```
 <?xml version="1.0" encoding="UTF-8"?>
- 
-<phpunit backupGlobals="false"
-         backupStaticAttributes="false"
+
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="http://schema.phpunit.de/4.1/phpunit.xsd"
+         backupGlobals="false"
          bootstrap="vendor/autoload.php"
          colors="true"
-         convertErrorsToExceptions="true"
-         convertNoticesToExceptions="true"
-         convertWarningsToExceptions="true"
-         processIsolation="false"
-         stopOnFailure="false"
-         syntaxCheck="false"
 >
- 
+
     <testsuites>
         <testsuite name="DarkWeb Design <Repository Name> Test Suite">
             <directory>tests</directory>
