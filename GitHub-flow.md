@@ -5,9 +5,9 @@
    * Add a license: `MIT License`
 2. Add repository to Travis CI [![](http://www.ibm.com/support/knowledgecenter/SS6RHZ_1.1.2.1/com.ibm.rational.pe.publishing.doc/images/tool_hyperlink.gif)](https://travis-ci.org/)
 3. Add repository to Codecov [![](http://www.ibm.com/support/knowledgecenter/SS6RHZ_1.1.2.1/com.ibm.rational.pe.publishing.doc/images/tool_hyperlink.gif)](https://codecov.io/)
-4. Add Codecov webhook to GitHub (Codecov: Settings » Create New Webhook)
+4. Add Codecov webhook to GitHub (_Codecov: Settings » Create New Webhook_)
 5. Add repository to Code Climate [![](http://www.ibm.com/support/knowledgecenter/SS6RHZ_1.1.2.1/com.ibm.rational.pe.publishing.doc/images/tool_hyperlink.gif)](https://codeclimate.com/)
-6. Add Code Climate webhook to GitHub (GitHub: Settings » Webhooks » Add webhook)
-   * Payload URL: https://codeclimate.com/webhooks
-   * Which events would you like to trigger this webhook: Send me everything
+6. Add Code Climate webhook to GitHub (_GitHub: Settings » Webhooks » Add webhook_)
+   * Payload URL: `https://codeclimate.com/webhooks`
+   * Which events would you like to trigger this webhook: `Send me everything`
 7. Clone repository via SSH
