@@ -3,11 +3,6 @@
 * Repository Name: `symfony-<component>`
 * Description: `Symfony <Component> [READ-ONLY] Subtree split of https://github.com/darkwebdesign/symfony`
 
-## Subtree management
-1. `git remote add symfony-<component> https://github.com/darkwebdesign/symfony-<component>.git`
-2. `git subtree split --prefix=<Component> -b symfony-<component>-<subtree-version>`
-3. `git push symfony-<component> symfony-<component>-<subtree-version>:<subtree-version>`
-
 ## Change flow
 1. `git checkout master`
 2. `git checkout -b <version>`
