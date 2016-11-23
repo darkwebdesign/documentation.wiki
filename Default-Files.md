@@ -81,7 +81,7 @@ phpunit.xml.dist
 >
  
     <testsuites>
-        <testsuite name="DarkWeb Design Symfony Validation Constraints Test Suite">
+        <testsuite name="DarkWeb Design <Repository Name> Test Suite">
             <directory>tests</directory>
         </testsuite>
     </testsuites>
