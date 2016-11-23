@@ -124,13 +124,13 @@ Learn more about it in its [documentation](https://github.com/darkwebdesign/<rep
  
 ### Installing via Composer
  
- ```bash
+\```bash
 composer require darkwebdesign/<repository-name>
- ```
+\```
  
- ```bash
+\```bash
 composer install
- ```
+\```
  
 ### License
  
