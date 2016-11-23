@@ -1,5 +1,6 @@
 ### Code Climate
 * https://docs.codeclimate.com/docs/removing-a-repository
+* https://docs.codeclimate.com/docs/missing-settings-link
 * https://docs.codeclimate.com/v1.0/docs/installing-our-webhook#github
 * https://docs.codeclimate.com/docs/browser-extension
 * https://docs.codeclimate.com/v1.0/docs/php
