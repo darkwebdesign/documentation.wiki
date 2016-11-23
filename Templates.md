@@ -1,4 +1,4 @@
-### .codeclimate
+### .codeclimate.yml
 ```
 engines:
     duplication:
