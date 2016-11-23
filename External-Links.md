@@ -1,1 +1,5 @@
-https://docs.codeclimate.com/docs/removing-a-repository
+* https://docs.codeclimate.com/docs/removing-a-repository
+* https://docs.codeclimate.com/v1.0/docs/installing-our-webhook#github
+* https://packagist.org/about#how-to-update-packages
+* https://shields.io/#your-badge
+* https://coderwall.com/p/5mtq6q/encrypt-your-code-climate-repo-token-for-public-repositories-on-travis-ci
