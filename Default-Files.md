@@ -1,3 +1,24 @@
+### .codeclimate
+```
+engines:
+    duplication:
+        enabled: true
+        config:
+            languages:
+                php:
+    phpcodesniffer:
+        enabled: true
+    phpmd:
+        enabled: true
+    markdownlint:
+        enabled: true
+
+ratings:
+    paths:
+        - "**.php"
+        - "**.md"
+```
+
 ### .gitignore
 ```
 /.idea/
@@ -24,10 +45,6 @@ script:
 after_success:
     - bash <(curl -s https://codecov.io/bash) -f build/logs/clover.xml
     - vendor/bin/test-reporter
- 
-addons:
-    code_climate:
-        repo_token: 6442c5fb6d51d0cf11bab49d2750a6f6bf6071402a0c7697d800847e89e5e333
 ```
 
 ### composer.json
