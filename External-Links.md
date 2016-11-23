@@ -3,7 +3,7 @@
 * https://docs.codeclimate.com/v1.0/docs/installing-our-webhook#github
 * https://docs.codeclimate.com/docs/browser-extension
 * https://docs.codeclimate.com/v1.0/docs/php
-https://docs.codeclimate.com/v1.0/docs/travis-ci-php-test-coverage
+* https://docs.codeclimate.com/v1.0/docs/travis-ci-php-test-coverage
 
 ### Packagist
 * https://packagist.org/about#how-to-update-packages
