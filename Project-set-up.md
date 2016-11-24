@@ -12,6 +12,24 @@
    * Which events would you like to trigger this webhook: `Send me everything`
 7. Clone repository via SSH
 
+### Configuring project
+1. Create GitHub project
+   * Name: `<Repository Name>`
+2. Add project columns
+   * Backlog
+   * Ready
+   * In Progress
+   * Closed
+
+### Configuring issues
+1. Add issue labels
+   * bug
+   * duplicate
+   * enhancement
+   * invalid
+   * question
+   * wontfix
+
 ### Creating package
 1. Add repository to Packagist [![](https://www.cst.ucf.edu/wp-content/themes/glider-child/images/icext.gif)](https://packagist.org/)
 2. Add Packagist webhook to GitHub (_GitHub: Settings » Integrations & services » Add service: Packagist_)
