@@ -29,6 +29,13 @@
 
 ### Configuring issues
 1. Add issue labels
+   * Priority: Blocker (#f8696b)
+   * Priority: Critical (#fbaa77)
+   * Priority: Major (#ffeb84)
+   * Priority: Minor (#b1d580)
+   * Priority: Trivial (#63be7b)
+
+
    * Bug (#ee0701)
    * Duplicate (#cccccc)
    * Improvement (#84b6eb)
