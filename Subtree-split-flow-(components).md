@@ -8,7 +8,7 @@
 2. `git checkout -b <version>`
 3. Make changes
 4. `git push -u origin <version>`
-5. `git subtree split --prefix=<Component> -b symfony-<component>-<subtree-version>`
+5. `git subtree split --prefix=<directory> -b symfony-<component>-<subtree-version>`
 6. `git push symfony-<component> symfony-<component>-<subtree-version>:<subtree-version>`
 7. Repeat step #5 and #6 for all other components
 
