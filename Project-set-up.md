@@ -29,9 +29,10 @@
 
 ### Configuring issues
 1. Add issue labels
-   * bug
-   * duplicate
-   * enhancement
-   * invalid
-   * question
-   * wontfix
+   * Bug (#ee0701)
+   * Duplicate (#cccccc)
+   * Improvement (#84b6eb)
+   * Invalid (#e6e6e6)
+   * New Feature (#128A0C)
+   * Question (#cc317c)
+   * Won't Fix (#ffffff)
