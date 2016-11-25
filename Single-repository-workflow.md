@@ -1,15 +1,12 @@
 ### Major version (eg: 3.0)
-1. `git checkout master`
-2. `git checkout -b <version>`
-3. `git push -u origin <version>`
-4. `git checkout -b ISSUE-<version>-<issue>`
-5. Make changes
-6. `git push -u origin ISSUE-<version>-<issue>`
-7. Create pull request from `ISSUE-<version>-<issue>` to `<version>`
-8. Merge pull request
-9. Repeat step 4-8 for more issues
-10. Update `CHANGELOG.md`
-11. Create release
+1. Create a new `<version>` branch from the `master` branch
+2. Create a new `ISSUE-<issue>` branch from the `version` branch
+3. Implement/fix issue
+4. Create pull request from `ISSUE-<issue>` to `<version>`
+5. Merge pull request
+6. Repeat step 2-5 for more issues
+7. Update `CHANGELOG.md`
+8. Create release
 
 ### Minor version (eg: 3.1)
 1. `git checkout <previous-version>`
