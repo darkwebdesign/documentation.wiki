@@ -3,7 +3,7 @@
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/improvement.png) **Improvement**: An improvement or enhancement to an existing feature or task.
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/newfeature.png) **New Feature**: A task that needs to be done.
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/task.png) **Task**: A task that needs to be done.
-* ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/question.png) **Qustion**: ...
+* ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/question.png) **Question**: A question tat needs to be answered.
 
 ### Priority Levels
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/priorities/blocker.png) **Blocker**: Blocks development and/or testing work, production could not run.
