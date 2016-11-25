@@ -6,7 +6,7 @@
 ### Initializing repository
 1. Clone repository via SSH
 2. Add default files
-3. Push changes to `master`
+3. Push changes to _master_
 
 ### Configuring services
 1. Add repository to Packagist [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://packagist.org/)
