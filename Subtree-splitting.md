@@ -7,8 +7,3 @@
 1. `git remote add <subtree-repository-name> https://github.com/darkwebdesign/<subtree-repository-name>.git`
 2. `git subtree split --prefix=<directory> -b <subtree-repository-name>-<subtree-version>`
 3. `git push <subtree-repository-name> <subtree-repository-name>-<subtree-version>:<subtree-version>`
-
-### Example
-1. `git remote add symfony-transformer https://github.com/darkwebdesign/symfony-transformer.git`
-2. `git subtree split --prefix=lib/Symfony/Transformer -b symfony-transformer-1.0`
-3. `git push symfony-transformer symfony-transformer-1.0:1.0`
