@@ -7,9 +7,10 @@
 6. Repeat step 2-5 for more issues
 7. Update component `CHANGELOG.md`
 8. Update main `CHANGELOG.md`
-9. Split the subtree to branch `<subtree-repository-name>-<subtree-version>`
-10. Push the subtree branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-11. Create release
+9. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
+10. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
+11. Create component release
+12. Create main release
 
 ### Minor version (eg: 3.1)
 1. Create a new `<version>` branch from the `<previous-version>` branch
