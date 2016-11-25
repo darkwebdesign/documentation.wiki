@@ -4,10 +4,11 @@
 3. `git push -u origin <version>`
 4. `git checkout -b ISSUE-<issue>`
 5. Make changes
-6. Create pull request from `ISSUE-<issue>` to `<version>`
-7. Merge pull request
-8. Update `CHANGELOG.md`
-9. Create release
+6. `git push -u origin ISSUE-<issue>`
+7. Create pull request from `ISSUE-<issue>` to `<version>`
+8. Merge pull request
+9. Update `CHANGELOG.md`
+10. Create release
 
 ### Minor version (eg: 3.1)
 1. `git checkout <previous-version>`
