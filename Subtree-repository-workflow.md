@@ -5,12 +5,10 @@
 4. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 5. Merge pull request
 6. Repeat step 2-5 for more issues
-7. Update component `CHANGELOG.md`
-8. Update main `CHANGELOG.md`
-9. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
-10. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-11. Create component release
-12. Create main release
+7. Update component and main `CHANGELOG.md`
+8. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
+9. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
+10. Create component and main release
 
 ### Minor version (eg: 3.1)
 1. Create a new `<version>` branch from the `<previous-version>` branch
