@@ -4,8 +4,8 @@
 3. `git push -u origin <version>`
 4. `git checkout -b ISSUE-<issue>`
 5. Make changes
-6. Create pull request
-7. Merge pull request to `<version>`
+6. Create pull request from `ISSUE-<issue>` to `<version>`
+7. Merge pull request
 8. Update `CHANGELOG.md`
 9. Create release
 
