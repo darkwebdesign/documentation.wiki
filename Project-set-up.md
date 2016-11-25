@@ -5,7 +5,7 @@
 
 ### Initializing repository
 1. Clone repository via SSH
-2. Add default files
+2. Add default files [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://github.com/darkwebdesign/documentation/tree/master/default-files)
 3. Push changes to _master_
 
 ### Configuring services
