@@ -13,11 +13,11 @@
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/priorities/trivial.png) **Trivial**: Cosmetic problem like misspelt words or misaligned text.
 
 ### Issue Resolutions
-* **Fixed**: A fix for this issue is checked into the tree and tested.
-* **Done**: The task has been done or the question has been answered.
-* **Duplicate**: The problem is a duplicate of an existing issue.
-* **Won't Fix**: The problem described is an issue which will never be fixed.
-* **Incomplete**: The problem is not completely described.
-* **Cannot Reproduce**: All attempts at reproducing this issue failed, or not enough information was available to reproduce this issue. Reading the code produces no clues as to why this behavior would occur. If more information appears later, please reopen the issue.
-* **Redundant**: The issue reported is no longer applicable.
-* **Invalid**: There is no issue, this is bogus.
+* ![](https://dummyimage.com/16x16/bfe5bf/bfe5bf.png) **Fixed**: A fix for this issue is checked into the tree and tested.
+* ![](https://dummyimage.com/16x16/bfe5bf/bfe5bf.png) **Done**: The task has been done or the question has been answered.
+* ![](https://dummyimage.com/16x16/ededed/ededed.png) **Duplicate**: The problem is a duplicate of an existing issue.
+* ![](https://dummyimage.com/16x16/ededed/ededed.png) **Won't Fix**: The problem described is an issue which will never be fixed.
+* ![](https://dummyimage.com/16x16/ededed/ededed.png) **Incomplete**: The problem is not completely described.
+* ![](https://dummyimage.com/16x16/ededed/ededed.png) **Cannot Reproduce**: All attempts at reproducing this issue failed, or not enough information was available to reproduce this issue. Reading the code produces no clues as to why this behavior would occur. If more information appears later, please reopen the issue.
+* ![](https://dummyimage.com/16x16/ededed/ededed.png) **Redundant**: The issue reported is no longer applicable.
+* ![](https://dummyimage.com/16x16/ededed/ededed.png) **Invalid**: There is no issue, this is bogus.
