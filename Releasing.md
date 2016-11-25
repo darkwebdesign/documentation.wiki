@@ -2,13 +2,13 @@
 ```
 # Changelog
 
-### <version> (<date>)
+### <release> (<date>)
 
 * [<issue>: <description>](<issue-link>)
 ```
 
 ### Release text
-* Release title: `v<version>` (eg: `v1.0.0`)
+* Release title: `v<release>` (eg: `v1.0.0`)
 ```
 Total issues resolved: **<amount>**
 
