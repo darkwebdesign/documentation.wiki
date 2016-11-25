@@ -13,5 +13,10 @@
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/priorities/trivial.png) **Trivial**: Cosmetic problem like misspelt words or misaligned text.
 
 ### Issue Resolutions
-* **Duplicate**: ...
-* **Won't Fix**: ...
+* **Fixed**: A fix for this issue is checked into the tree and tested.
+* **Duplicate**: The problem is a duplicate of an existing issue.
+* **Won't Fix**: The problem described is an issue which will never be fixed.
+* **Incomplete**: The problem is not completely described.
+* **Cannot Reproduce**: All attempts at reproducing this issue failed, or not enough information was available to reproduce this issue. Reading the code produces no clues as to why this behavior would occur. If more information appears later, please reopen the issue.
+* **Redundant**: The issue reported is no longer applicable.
+* **Invalid**: There is no issue, this is bogus.
