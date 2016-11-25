@@ -2,7 +2,7 @@
 1. Create a new `<version>` branch from the `master` branch
 2. Create a new `ISSUE-<issue>` branch from the `version` branch
 3. Implement/fix issue
-4. Create pull request from `ISSUE-<issue>` to `<version>`
+4. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 5. Merge pull request
 6. Repeat step 2-5 for more issues
 7. Update `CHANGELOG.md`
