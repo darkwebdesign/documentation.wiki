@@ -8,5 +8,5 @@
 * [Legend](https://github.com/darkwebdesign/documentation/wiki/Legend)
 
 ### Other
-* [External links](https://github.com/darkwebdesign/documentation/wiki/External-links)
 * [Commands](https://github.com/darkwebdesign/documentation/wiki/Commands)
+* [External links](https://github.com/darkwebdesign/documentation/wiki/External-links)
