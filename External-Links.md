@@ -1,4 +1,4 @@
-## GitHub plugins
+### GitHub plugins
 * https://docs.codeclimate.com/docs/browser-extension
 * https://www.zenhub.com/blog/working-with-epics-in-github/
 
