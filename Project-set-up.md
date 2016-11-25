@@ -8,7 +8,7 @@
 2. Add default files
 3. Push changes to `master`
 
-### Setting-up services
+### Configuring services
 1. Add repository to Packagist [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://packagist.org/)
 2. Add Packagist webhook to GitHub (_GitHub: Settings » Integrations & services » Add service: Packagist_)
    * User: `raymondschouten`
