@@ -1,3 +1,12 @@
+### Changelog text
+```
+# Changelog
+
+### <version> (<date>)
+
+* [<issue>: <description>](<issue-link)
+```
+
 ### Release text
 * Release title: `v<version>` (eg: `v1.0.0`)
 ```
