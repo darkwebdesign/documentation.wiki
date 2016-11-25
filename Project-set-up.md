@@ -2,21 +2,24 @@
 1. Create GitHub repository [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://github.com/organizations/darkwebdesign/repositories/new)
    * Repository name: `<repository-name>`
    * Description: `<Repository Name>`
-   * Add a license: `MIT License`
-2. Add repository to Travis CI [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://travis-ci.org/)
-3. Add repository to Codecov [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://codecov.io/)
-4. Add Codecov webhook to GitHub (_Codecov: Settings » Create New Webhook_)
-5. Add repository to Code Climate [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://codeclimate.com/)
-6. Add Code Climate webhook to GitHub (_GitHub: Settings » Webhooks » Add webhook_)
-   * Payload URL: `https://codeclimate.com/webhooks`
-   * Which events would you like to trigger this webhook: `Send me everything`
-7. Clone repository via SSH
 
-### Creating package (requires composer.json)
+### Initializing repository
+1. Clone repository via SSH
+2. Add default files
+3. Push changes to `master`
+
+### Setting-up services
 1. Add repository to Packagist [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://packagist.org/)
 2. Add Packagist webhook to GitHub (_GitHub: Settings » Integrations & services » Add service: Packagist_)
    * User: `raymondschouten`
    * Token: `<token>`
+3. Add repository to Travis CI [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://travis-ci.org/)
+4. Add repository to Codecov [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://codecov.io/)
+5. Add Codecov webhook to GitHub (_Codecov: Settings » Create New Webhook_)
+6. Add repository to Code Climate [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://codeclimate.com/)
+7. Add Code Climate webhook to GitHub (_GitHub: Settings » Webhooks » Add webhook_)
+   * Payload URL: `https://codeclimate.com/webhooks`
+   * Which events would you like to trigger this webhook: `Send me everything`
 
 ### Configuring project
 1. Create GitHub project
