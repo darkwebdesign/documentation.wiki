@@ -12,11 +12,14 @@
    * Which events would you like to trigger this webhook: `Send me everything`
 7. Clone repository via SSH
 
-### Creating package
-1. Add repository to Packagist [![](https://www.cst.ucf.edu/wp-content/themes/glider-child/images/icext.gif)](https://packagist.org/)
-2. Add Packagist webhook to GitHub (_GitHub: Settings » Integrations & services » Add service: Packagist_)
-   * User: `raymondschouten`
-   * Token: `<token>`
+### Configuring project
+1. Create GitHub project
+   * Name: `<Repository Name>`
+2. Add project columns
+   * Backlog
+   * Ready
+   * In Progress
+   * Closed
 
 ### Configuring issues
 1. Add issue labels
@@ -42,11 +45,8 @@
      * ![](https://dummyimage.com/16x16/ededed/ededed.png) Resolution: Redundant (#ededed)
      * ![](https://dummyimage.com/16x16/fad8c7/fad8c7.png) Resolution: Won't Fix (#fad8c7)
 
-### Configuring project (requires composer.json)
-1. Create GitHub project
-   * Name: `<Repository Name>`
-2. Add project columns
-   * Backlog
-   * Ready
-   * In Progress
-   * Closed
+### Creating package (requires composer.json)
+1. Add repository to Packagist [![](https://www.cst.ucf.edu/wp-content/themes/glider-child/images/icext.gif)](https://packagist.org/)
+2. Add Packagist webhook to GitHub (_GitHub: Settings » Integrations & services » Add service: Packagist_)
+   * User: `raymondschouten`
+   * Token: `<token>`
