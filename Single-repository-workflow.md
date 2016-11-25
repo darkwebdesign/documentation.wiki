@@ -7,7 +7,7 @@
 6. `git push -u origin ISSUE-<issue>`
 7. Create pull request from `ISSUE-<issue>` to `<version>`
 8. Merge pull request
-9. Repeat step 5 - 8 for more issues
+9. Repeat step 5-8 for more issues
 10. Update `CHANGELOG.md`
 11. Create release
 
