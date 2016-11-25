@@ -14,6 +14,7 @@
 
 ### Issue Resolutions
 * **Fixed**: A fix for this issue is checked into the tree and tested.
+* **Done**: The task has been done or the question has been answered.
 * **Duplicate**: The problem is a duplicate of an existing issue.
 * **Won't Fix**: The problem described is an issue which will never be fixed.
 * **Incomplete**: The problem is not completely described.
