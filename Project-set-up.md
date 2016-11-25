@@ -29,17 +29,24 @@
 
 ### Configuring issues
 1. Add issue labels
-   * Priority: Blocker (#f8696b)
-   * Priority: Critical (#fbaa77)
-   * Priority: Major (#ffeb84)
-   * Priority: Minor (#b1d580)
-   * Priority: Trivial (#63be7b)
-
-
-   * Bug (#ee0701)
-   * Duplicate (#cccccc)
-   * Improvement (#84b6eb)
-   * Invalid (#e6e6e6)
-   * New Feature (#128A0C)
-   * Question (#cc317c)
-   * Won't Fix (#ffffff)
+   * Priorities:
+     * Priority: Blocker (#f8696b)
+     * Priority: Critical (#fbaa77)
+     * Priority: Major (#ffeb84)
+     * Priority: Minor (#b1d580)
+     * Priority: Trivial (#63be7b)
+   * Issue types:
+     * Issue Type: Bug (#d04437)
+     * Issue Type: Improvement (#67ab49)
+     * Issue Type: New Feature (#67ab49)
+     * Issue Type: Question (#9da8b5)
+     * Issue Type: Task (#3b7fc4)
+   * Resolutions:
+     * Resolution: Cannot Reproduce (#ededed)
+     * Resolution: Done (#bfe5bf)
+     * Resolution: Duplicate (#ededed)
+     * Resolution: Fixed (#bfe5bf)
+     * Resolution: Incomplete (#ededed)
+     * Resolution: Invalid (#ededed)
+     * Resolution: Redundant (#ededed)
+     * Resolution: Won't Fix (#fad8c7)
