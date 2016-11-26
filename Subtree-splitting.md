@@ -1,7 +1,7 @@
 ### New subtree repository
 1. Create GitHub repository [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://github.com/organizations/darkwebdesign/repositories/new)
-   * Repository Name: `symfony-<component>`
-   * Description: `Symfony <Component> [READ-ONLY] Subtree split of https://github.com/darkwebdesign/symfony`
+   * Repository Name: `<subtree-repository-name>`
+   * Description: `<Subtree Repository Name> [READ-ONLY] Subtree split of https://github.com/darkwebdesign/<repository-name>`
 
 ### Subtree management
 1. `git remote add <subtree-repository-name> https://github.com/darkwebdesign/<subtree-repository-name>.git`
