@@ -7,9 +7,10 @@
 6. Merge pull request
 7. Repeat step 3-6 for more issues
 8. Update main and component `CHANGELOG.md`
-9. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
-10. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-11. Create main and component release
+9. Update main `composer.json` ("replaces" section)
+10. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
+11. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
+12. Create main and component release
 
 ### Minor version (eg: 3.1)
 1. Create a new release milestone
@@ -20,9 +21,10 @@
 6. Merge pull request
 7. Repeat step 3-6 for more issues
 8. Update main and component `CHANGELOG.md`
-9. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
-10. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-11. Create main and component release
+9. Update main `composer.json` ("replaces" section)
+10. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
+11. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
+12. Create main and component release
 
 ### Patch version
 1. Create a new release milestone
@@ -32,6 +34,7 @@
 5. Merge pull request
 6. Repeat step 2-5 for more issues
 7. Update main and component `CHANGELOG.md`
-8. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
-9. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-10. Create main and component release
+8. Update main `composer.json` ("replaces" section)
+9. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
+10. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
+11. Create main and component release
