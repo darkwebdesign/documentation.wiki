@@ -22,7 +22,7 @@
 * ![](https://dummyimage.com/16x16/ededed/ededed.png) **Redundant**: The issue reported is no longer applicable.
 * ![](https://dummyimage.com/16x16/ededed/ededed.png) **Invalid**: There is no issue, this is bogus.
 
-Project Board Lanes
+### Project Board Lanes
 * **Backlog**: Issues in this lane are scheduled for any of the upcoming releases, but not yet ready to be picked up.
 * **Ready**: Issues in this lane are ready to be picked up.
 * **In Progress**: Issues in this lane are in progress.
