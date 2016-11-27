@@ -21,3 +21,9 @@
 * ![](https://dummyimage.com/16x16/ededed/ededed.png) **Cannot Reproduce**: All attempts at reproducing this issue failed, or not enough information was available to reproduce this issue. Reading the code produces no clues as to why this behavior would occur. If more information appears later, please reopen the issue.
 * ![](https://dummyimage.com/16x16/ededed/ededed.png) **Redundant**: The issue reported is no longer applicable.
 * ![](https://dummyimage.com/16x16/ededed/ededed.png) **Invalid**: There is no issue, this is bogus.
+
+Project Board Lanes
+* **Backlog**: Issues in this lane are scheduled for any of the upcoming releases, but not yet ready to be picked up.
+* **Ready**: Issues in this lane are ready to be picked up.
+* **In Progress**: Issues in this lane are in progress.
+* **Closed**: Issues in this lane are closed and will be released in any of the next releases.
