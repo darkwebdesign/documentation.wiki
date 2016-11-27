@@ -7,7 +7,7 @@
 6. Merge pull request
 7. Repeat step 3-6 for more issues
 8. Update main and component `CHANGELOG.md`
-9. Update main `composer.json` ("replaces" section)
+9. Update main `composer.json` ("replace" section)
 10. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
 11. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
 12. Create main and component release
@@ -21,7 +21,7 @@
 6. Merge pull request
 7. Repeat step 3-6 for more issues
 8. Update main and component `CHANGELOG.md`
-9. Update main `composer.json` ("replaces" section)
+9. Update main `composer.json` ("replace" section)
 10. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
 11. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
 12. Create main and component release
@@ -34,7 +34,7 @@
 5. Merge pull request
 6. Repeat step 2-5 for more issues
 7. Update main and component `CHANGELOG.md`
-8. Update main `composer.json` ("replaces" section)
+8. Update main `composer.json` ("replace" section)
 9. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
 10. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
 11. Create main and component release
