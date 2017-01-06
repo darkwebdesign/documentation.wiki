@@ -6,7 +6,7 @@
 5. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 6. Merge pull request
 7. Repeat step 3-6 for more issues
-8. Update `README.md`
+8. Update `README.md` (badges, documentation link)
 9. Update `CHANGELOG.md`
 10. Create release
 
@@ -18,7 +18,7 @@
 5. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 6. Merge pull request
 7. Repeat step 3-6 for more issues
-8. Update `README.md`
+8. Update `README.md` (badges, documentation link)
 9. Update `CHANGELOG.md`
 10. Create release
 
@@ -29,6 +29,6 @@
 4. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 5. Merge pull request
 6. Repeat step 2-5 for more issues
-7. Update `README.md`
+7. Update `README.md` (badges, documentation link)
 8. Update `CHANGELOG.md`
 9. Create release
