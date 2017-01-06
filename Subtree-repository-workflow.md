@@ -14,7 +14,7 @@
 
 ### Minor version (eg: 3.1)
 1. Create a new release milestone
-2. Create a new `<version>` branch from the `previous-version` branch
+2. Create a new `<version>` branch from the `<previous-version>` branch
 3. Create a new `ISSUE-<issue>` branch from the `<version>` branch
 4. Implement/fix issue
 5. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
