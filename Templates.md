@@ -2,7 +2,7 @@
 ```
 # Changelog
 
-### <release> (<date>)
+## <release> (<date>)
 
 * [<issue>: <description>](<issue-link>)
 ```
