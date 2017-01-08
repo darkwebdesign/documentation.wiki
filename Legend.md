@@ -1,7 +1,7 @@
 ### Issue Types
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/bug.png) **Bug**: A problem which impairs or prevents the functions of the product.
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/improvement.png) **Improvement**: An improvement or enhancement to an existing feature or task.
-* ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/newfeature.png) **New Feature**: A task that needs to be done.
+* ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/newfeature.png) **New Feature**: A new feature of the product, which has yet to be developed.
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/task.png) **Task**: A task that needs to be done.
 * ![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/issuetypes/question.png) **Question**: A question that needs to be answered.
 
