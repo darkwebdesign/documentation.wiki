@@ -6,8 +6,7 @@
 5. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 6. Merge pull request
 7. Repeat step 3-6 for more issues
-8. Update `CHANGELOG.md`
-9. Create release
+8. Create release
 
 ### Minor version (eg: 3.1)
 1. Create a new release milestone
@@ -17,8 +16,7 @@
 5. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 6. Merge pull request
 7. Repeat step 3-6 for more issues
-8. Update `CHANGELOG.md`
-9. Create release
+8. Create release
 
 ### Patch version
 1. Create a new release milestone
@@ -27,5 +25,4 @@
 4. Create pull request from the `ISSUE-<issue>` branch to the `<version>` branch
 5. Merge pull request
 6. Repeat step 2-5 for more issues
-7. Update `CHANGELOG.md`
-8. Create release
+7. Create release
