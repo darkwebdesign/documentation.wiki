@@ -10,7 +10,7 @@
 9. Update main `composer.json` ("replace" section)
 10. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
 11. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-12. Create main and component release
+12. Create release for main and all component repositories
 
 ### Minor version (eg: 3.1)
 1. Create a new release milestone
@@ -24,7 +24,7 @@
 9. Update main `composer.json` ("replace" section)
 10. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
 11. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-12. Create main and component release
+12. Create release for main and all component repositories
 
 ### Patch version
 1. Create a new release milestone
@@ -36,4 +36,4 @@
 7. Update main `composer.json` ("replace" section)
 8. Subtree split the component directory to branch `<subtree-repository-name>-<subtree-version>`
 9. Push the branch `<subtree-repository-name>-<subtree-version>` to the subtree repository branch `<subtree-version>`
-10. Create main and component release
+10. Create release for main and all component repositories
