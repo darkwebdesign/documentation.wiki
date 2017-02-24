@@ -29,6 +29,7 @@
    * Backlog
    * Ready
    * In Progress
+   * In Test
    * Closed
 
 ### Configuring issues
