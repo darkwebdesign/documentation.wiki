@@ -19,9 +19,6 @@
 5. Add repository to Codecov [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://codecov.io/)
 6. Add Codecov webhook to GitHub (_Codecov: Settings » Create New Webhook_)
 7. Add repository to Code Climate [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://codeclimate.com/)
-8. Add Code Climate webhook to GitHub (_GitHub: Settings » Webhooks » Add webhook_)
-   * Payload URL: `https://codeclimate.com/webhooks`
-   * Which events would you like to trigger this webhook: `Send me everything`
 
 ### Configuring project
 1. Create GitHub project
