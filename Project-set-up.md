@@ -12,7 +12,7 @@
 ### Configuring services
 1. Add repository to Packagist [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://packagist.org/)
 2. Add Packagist webhook to GitHub (_GitHub: Settings » Integrations & services » Add service: Packagist_)
-   * User: `raymondschouten`
+   * User: `<username>`
    * Token: `<token>`
 3. Test Packagist webhook (_GitHub: Settings » Integrations & services » Packagist: edit » Test service_)
 4. Add repository to Travis CI [![](https://github.com/darkwebdesign/documentation/raw/master/images/icons/link.gif)](https://travis-ci.org/)
