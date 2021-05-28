@@ -2,6 +2,9 @@
 * https://docs.codeclimate.com/docs/browser-extension
 * https://www.zenhub.com/blog/working-with-epics-in-github/
 
+### Travis CI
+* https://docs.travis-ci.com/user/languages/php/#php-versions
+
 ### Code Climate
 * https://docs.codeclimate.com/docs/removing-a-repository
 * https://docs.codeclimate.com/docs/missing-settings-link
